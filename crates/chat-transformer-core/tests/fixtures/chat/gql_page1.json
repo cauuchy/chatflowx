@@ -1,0 +1,31 @@
+{
+  "data": {
+    "video": {
+      "id": "123456",
+      "creator": { "id": "999", "channel": { "id": "999" } },
+      "comments": {
+        "edges": [
+          {
+            "cursor": "cursor-page-1",
+            "node": {
+              "id": "comment-1",
+              "contentOffsetSeconds": 60.0,
+              "createdAt": "2026-01-01T01:00:00Z",
+              "commenter": {
+                "id": "user-1",
+                "login": "viewer1",
+                "displayName": "Viewer1"
+              },
+              "message": {
+                "fragments": [{ "text": "hello world" }],
+                "userBadges": [{ "setID": "premium", "version": "1" }],
+                "userColor": "#FF0000"
+              }
+            }
+          }
+        ],
+        "pageInfo": { "hasNextPage": true, "hasPreviousPage": false }
+      }
+    }
+  }
+}

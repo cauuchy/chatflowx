@@ -1,0 +1,9 @@
+{
+  "data": {
+    "videoPlaybackAccessToken": {
+      "value": "test-playback-token",
+      "signature": "test-playback-sig",
+      "__typename": "PlaybackAccessToken"
+    }
+  }
+}

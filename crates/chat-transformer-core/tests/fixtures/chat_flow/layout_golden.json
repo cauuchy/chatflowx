@@ -1,0 +1,32 @@
+{
+  "video_width": 1920,
+  "video_height": 1080,
+  "comments": [
+    {
+      "id": "g1",
+      "text": "Alpha",
+      "parts": [{ "kind": "text", "text": "Alpha" }],
+      "color": "#FFFFFF",
+      "offset_seconds": 0.0,
+      "expire_seconds": 11.033333,
+      "lane_index": 0,
+      "lane_y": 24.0,
+      "width_px": 66.0,
+      "height_px": 24.0,
+      "speed_px_per_sec": 180.0
+    },
+    {
+      "id": "g2",
+      "text": "Beta",
+      "parts": [{ "kind": "text", "text": "Beta" }],
+      "color": "#FFFFFF",
+      "offset_seconds": 1.0,
+      "expire_seconds": 11.96,
+      "lane_index": 1,
+      "lane_y": 64.0,
+      "width_px": 52.8,
+      "height_px": 24.0,
+      "speed_px_per_sec": 180.0
+    }
+  ]
+}

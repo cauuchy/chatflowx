@@ -1,0 +1,12 @@
+/target
+**/target
+node_modules
+dist
+ui/dist
+src-tauri/target
+*.log
+.DS_Store
+*.mp4
+
+# FFmpeg binaries
+vendor/ffmpeg/**/*.exe

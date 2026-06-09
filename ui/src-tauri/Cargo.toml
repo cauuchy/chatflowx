@@ -1,0 +1,36 @@
+[package]
+name = "chatflowx"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "ChatFlowX — Twitch VOD chat overlay desktop app"
+
+[lib]
+name = "chatflowx_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+chat-transformer-core = { path = "../../crates/chat-transformer-core" }
+reqwest.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-opener = "2"
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+dirs.workspace = true
+open = "5"
+
+[target.'cfg(windows)'.dependencies]
+tauri-winrt-notification = "0.7"
+windows-registry = "0.5"
+windows-sys = { version = "0.59", features = ["Win32_UI_Shell"] }
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,27 @@
+{
+  "data": {
+    "video": {
+      "id": "123456",
+      "creator": { "id": "999", "channel": { "id": "999" } },
+      "comments": {
+        "edges": [
+          {
+            "cursor": "cursor-deleted",
+            "node": {
+              "id": "comment-deleted",
+              "contentOffsetSeconds": 10.0,
+              "createdAt": "2026-01-01T01:00:00Z",
+              "commenter": null,
+              "message": {
+                "fragments": [{ "text": "ghost" }],
+                "userBadges": [],
+                "userColor": null
+              }
+            }
+          }
+        ],
+        "pageInfo": { "hasNextPage": false, "hasPreviousPage": false }
+      }
+    }
+  }
+}
